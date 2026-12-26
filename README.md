@@ -1,11 +1,21 @@
 
-# SAP ABAP Projects
+# SAP ABAP project. 
 
 ## 1. Employee Management System
-![Employee 1](Employee-Management-System/emp1.jpg)
+An SAP ABAP project to manage and display employee data.
 
-## 2. BAPI Upload
-![BAPI 1](BAPI/bapi1.jpg)
+[View Code](ZRH_MANAGEMENT_SYSTEM.txt)
 
-## 3. CRUD Operations (Report)
-![Module Pool 1](Module-Pool/mp1.jpg)
+![Employee Management](emp1.jpg)
+
+## 2. BAPI Employee Upload
+An ABAP program to upload employee data using a custom BAPI.
+
+[View Code](Employee_BAPI_Code.txt)
+
+
+## 3. Function Module
+A custom function module used for the employee data upload.
+
+[View Code](function%20module%20bapi.txt)
+
