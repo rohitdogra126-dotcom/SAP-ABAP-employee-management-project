@@ -1,0 +1,12 @@
+BAPI OUTPUT
+Table: ZRHEMP_PRJ (5 entries)
+
++--------+----------+---------------+-------------------+
+| EMP_ID | EMP NAME | DEPARTMENT    | DESIGNATION       |
++--------+----------+---------------+-------------------+
+| 1001   | ROHIT    | SAP           | JUNIOR ASSISTANT  |
+| 1002   | RAHUL    | SAP MM        | ASSISTANT MANAGER |
+| 1003   | RISHAV   | SAP SD        | DEPUTY MANAGER    |
+| 1004   | ROHAN    | SAP FICO      | MANAGER           |
+| 1005   | ROHANI   | IT DEPARTMENT | MANAGER           |
++--------+----------+---------------+-------------------+
