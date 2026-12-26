@@ -6,7 +6,6 @@ An SAP ABAP project to manage and display employee data.
 
 [View Code](ZRH_MANAGEMENT_SYSTEM.txt)
 
-![Employee Management](emp1.jpg)
 
 ## 2. BAPI Employee Upload
 An ABAP program to upload employee data using a custom BAPI.
