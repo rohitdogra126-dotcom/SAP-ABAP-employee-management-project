@@ -96,6 +96,34 @@ Project Features
 
 [View Code](function%20module%20bapi.txt)
 
+
+## SAP ABAP SmartForm – Employee Management
+
+An SAP ABAP SmartForm project for displaying
+employee details in a professional print format.
+
+### Technologies Used
+- SAP ABAP
+- SmartForms
+- Internal Tables
+- Open SQL
+- Function Modules
+- SE38 / SMARTFORMS
+
+### Project Features
+- Employee data retrieval.
+- Dynamic SmartForm calling.
+- Employee details display.
+- Company logo and barcode.
+- Date and time display.
+- Employee signature section.
+
+### Project Files
+- [View Code](ZRH_SMARTFORM.txt)
+- [View Output](SmartForm-output.jpg)
+- [View Photo](SmartForm-design.jpg)
+
+
 Learning Outcomes
 
 - Practical knowledge of SAP ABAP.
