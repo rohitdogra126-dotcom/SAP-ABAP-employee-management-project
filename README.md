@@ -121,7 +121,7 @@ employee details in a professional print format.
 ### Project Files
 - [View Code](https://github.com/rohitdogra126-dotcom/SAP-ABAP-employee-management-project/blob/main/Smartform%20code.txt)
 - [View Output](https://github.com/rohitdogra126-dotcom/SAP-ABAP-employee-management-project/blob/main/Smartform%20output.jpg) 
-- [View Photo](SmartForm-design.jpg)
+- [View Photo](https://github.com/rohitdogra126-dotcom/SAP-ABAP-employee-management-project/blob/main/Smartform.jpg)
 
 
 Learning Outcomes
@@ -133,6 +133,7 @@ Learning Outcomes
 - Internal Tables and Open SQL.
 - Employee data management.
 - Practical ABAP programming experience.
+- understand of smartform. 
 - Error handling and debugging.
 
 Technologies and Tools
@@ -144,6 +145,7 @@ Technologies and Tools
 - SE37
 - SE38
 - SE80
+- smartforms
 
 Project By
 
