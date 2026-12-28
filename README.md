@@ -120,7 +120,7 @@ employee details in a professional print format.
 
 ### Project Files
 - [View Code](https://github.com/rohitdogra126-dotcom/SAP-ABAP-employee-management-project/blob/main/Smartform%20code.txt)
-- [View Output](SmartForm-output.jpg)
+- [View Output](https://github.com/rohitdogra126-dotcom/SAP-ABAP-employee-management-project/blob/main/Smartform%20output.jpg) 
 - [View Photo](SmartForm-design.jpg)
 
 
