@@ -55,7 +55,7 @@ Technologies Used
 - Internal Tables
 - Structure and Tables
 
-Project Features
+Project Features inka
 
 - Employee data upload.
 - BAPI-based data processing.
@@ -63,9 +63,9 @@ Project Features
 - Success and error message handling.
 - Data validation.
 
-[View Code](BAPI_Output.txt)
+[View Code](employee_bapi_code.txt)
 
-[view Output](Employee_Management_Output.txt)
+[view Output](BAPI_Output.txt)
 
 
 ## 3. Function Module
